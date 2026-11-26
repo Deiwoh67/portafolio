@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800&family=Rajdhani:wght@400;500;600;700&display=swap');
+:root{--cyan:#42e8ff;--pink:#ff4fd8;--bg:#070b18;--panel:#101a30;--muted:#9aabc7}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 50% 0%,#15264a 0,#070b18 58%);color:#fff;font-family:'Rajdhani',Arial,sans-serif;min-height:100vh}
+.app{max-width:1100px;margin:auto;padding:18px 22px 14px}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}
+.logo{font:800 20px Orbitron,sans-serif;letter-spacing:2px}.logo span{color:var(--cyan)}
+.top-note,.eyebrow{font:600 11px Orbitron,sans-serif;letter-spacing:2px;color:var(--muted)}
+main{min-height:calc(100vh - 110px);display:grid;place-items:center}
+.panel{width:min(620px,100%);padding:34px 36px 30px;border:1px solid #29466d;border-radius:20px;background:linear-gradient(145deg,#14233eec,#0b1224f2);box-shadow:0 25px 80px #0008;text-align:center}
+.panel h1{font:800 clamp(36px,8vw,64px) Orbitron,sans-serif;letter-spacing:4px;margin:8px 0;color:#fff;text-shadow:0 0 22px #42e8ff65}
+.lead{color:#b8c8df;font-size:19px;margin:0 auto 24px;max-width:460px}
+.level-list{display:grid;gap:12px;margin:24px 0}
+.level-card{display:flex;align-items:center;text-align:left;gap:16px;width:100%;padding:15px 18px;background:#0b1428;border:1px solid #29466d;border-radius:12px;color:#fff;cursor:pointer;transition:.18s}
+.level-card:hover{transform:translateY(-2px);border-color:var(--cyan);box-shadow:0 0 22px #42e8ff20}
+.level-num{font:700 23px Orbitron,sans-serif;color:var(--cyan);width:45px}
+.level-info{display:grid;flex:1}.level-info b{font-size:20px}.level-info small{color:var(--muted);font-size:15px}
+.level-arrow{color:var(--pink);font-size:19px}
+.controls-hint{color:#91a4c2;font-size:15px;margin:18px 0 0}
+.game-wrap{width:100%;position:relative;border:1px solid #2a456d;border-radius:16px;overflow:hidden;background:#080f20;box-shadow:0 25px 80px #0008}
+.hidden{display:none!important}
+.hud{height:56px;display:flex;align-items:center;justify-content:space-between;padding:0 16px;background:#0c162b}
+.hud-level{display:flex;flex-direction:column;text-align:center;line-height:1.1}.hud-level b{font:600 13px Orbitron,sans-serif}.hud-level span{font:600 11px Orbitron,sans-serif;color:var(--cyan);margin-top:5px;letter-spacing:1px}
+.small-btn{border:1px solid #355174;background:#142541;color:#dbeaff;padding:7px 12px;border-radius:7px;cursor:pointer;font:600 12px Orbitron,sans-serif}
+.progress{height:5px;background:#263652}.progress div{height:100%;width:0;background:linear-gradient(90deg,var(--cyan),var(--pink));transition:width .08s}
+canvas{display:block;width:100%;height:auto;touch-action:none;background:#091326}
+.touch-hint{text-align:center;padding:8px;background:#0c162b;color:#8196b5;font:600 10px Orbitron,sans-serif;letter-spacing:1px}
+.overlay{position:absolute;inset:61px 0 34px;display:grid;place-items:center;background:#050a16c9;backdrop-filter:blur(5px)}
+.overlay-box{width:min(390px,90%);padding:28px;text-align:center;border:1px solid #31527c;border-radius:16px;background:#101d34}
+.overlay-box h2{font:800 30px Orbitron,sans-serif;margin:8px 0}.overlay-box p:not(.eyebrow){color:#b5c5dc}
+.main-btn{display:block;width:100%;border:0;border-radius:8px;padding:12px;margin-top:10px;background:var(--cyan);color:#07101e;font:800 13px Orbitron,sans-serif;cursor:pointer}
+.secondary-btn{background:var(--pink);color:#18091a}.text-btn{background:none;border:0;color:#a8bad4;margin-top:13px;cursor:pointer;font:600 15px 'Rajdhani',sans-serif}
+footer{text-align:center;color:#647895;font:600 10px Orbitron,sans-serif;letter-spacing:1.5px;padding:13px}footer span{color:var(--cyan)}
+@media(max-width:600px){.app{padding:12px 10px}.top-note{font-size:8px}.panel{padding:26px 17px}.level-card{padding:13px}.level-info b{font-size:18px}.hud{padding:0 8px}.small-btn{padding:7px 8px;font-size:10px}.hud-level b{font-size:11px}}
+/* Modo incrustado (dentro del portafolio) */
+.embed body{background:#070b18}
+.embed .top,.embed footer{display:none}
+.embed .app{max-width:none;padding:10px}
+.embed main{min-height:calc(100vh - 20px)}

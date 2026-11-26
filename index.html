@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Richard Condori — Portafolio</title>
+<meta name="description" content="Portafolio de Richard Adrian Condori Asistiri, estudiante de El Alto, Bolivia, con interés en informática y programación.">
+<meta name="theme-color" content="#070b18">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+<!-- NAVEGACIÓN -->
+<header class="nav" id="nav">
+  <a href="#inicio" class="brand" aria-label="Inicio"><span>R</span>C</a>
+  <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false"><i></i><i></i><i></i></button>
+  <nav class="links" id="links">
+    <a href="#inicio">Inicio</a>
+    <a href="#perfil">Perfil</a>
+    <a href="#habilidades">Habilidades</a>
+    <a href="#formacion">Formación</a>
+    <a href="#creaciones">Creaciones</a>
+    <a href="#contacto" class="cta-link">Contacto</a>
+  </nav>
+</header>
+
+<main>
+<!-- INICIO -->
+<section class="hero" id="inicio">
+  <div class="grid-floor" aria-hidden="true"></div>
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <p class="eyebrow"><span class="dot"></span> EL ALTO, BOLIVIA · PORTAFOLIO</p>
+      <h1>
+        <span class="n1">RICHARD ADRIAN</span>
+        <span class="n2">CONDORI ASISTIRI</span>
+      </h1>
+      <p class="typed-line"><span class="prompt">&gt;</span> <span id="typed"></span><span class="caret"></span></p>
+      <p class="lead">Estudiante de secundaria con interés en la informática y la tecnología. Busco mi primera oportunidad para aprender, aportar y crecer.</p>
+      <div class="hero-btns">
+        <a href="#creaciones" class="btn btn-primary">▶ Jugar mi creación</a>
+        <a href="#contacto" class="btn btn-ghost">Contáctame</a>
+      </div>
+    </div>
+
+    <div class="scene" id="scene" aria-hidden="true">
+      <div class="scene-inner" id="sceneInner">
+        <div class="orbit o1"></div>
+        <div class="orbit o2"></div>
+        <div class="cube" id="cube">
+          <div class="face f1">HTML</div>
+          <div class="face f2">CSS</div>
+          <div class="face f3">JS</div>
+          <div class="face f4">RC</div>
+          <div class="face f5">&lt;/&gt;</div>
+          <div class="face f6">▶</div>
+          <div class="core"></div>
+        </div>
+        <span class="chip c1">&lt;html&gt;</span>
+        <span class="chip c2">{ css }</span>
+        <span class="chip c3">function()</span>
+        <span class="chip c4">const yo = "Richard";</span>
+        <span class="chip c5">5to Sec.</span>
+      </div>
+      <p class="scene-hint">arrastra el cubo</p>
+    </div>
+  </div>
+  <a href="#perfil" class="scroll-cue" aria-label="Bajar"><span></span></a>
+</section>
+
+<!-- PERFIL -->
+<section class="section" id="perfil">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow">01 · SOBRE MÍ</p>
+      <h2>Perfil <em>profesional</em></h2>
+    </div>
+    <div class="two-col reveal">
+      <article class="card tilt" data-tilt="8">
+        <div class="card-icon">◆</div>
+        <h3>Quién soy</h3>
+        <p>Estudiante de secundaria con interés en el área de informática y tecnología. Cuento con conocimientos básicos de programación y manejo de computadoras. Me adapto a nuevas indicaciones, tengo disposición para aprender y puedo trabajar en equipo.</p>
+      </article>
+      <article class="card tilt pink" data-tilt="8">
+        <div class="card-icon">◎</div>
+        <h3>Objetivo laboral</h3>
+        <p>Obtener una primera oportunidad de trabajo en la que pueda aportar responsabilidad, ganas de aprender y conocimientos básicos de informática, mientras desarrollo nuevas capacidades.</p>
+      </article>
+    </div>
+    <div class="stats reveal">
+      <div class="stat tilt" data-tilt="14"><b>5to</b><span>de secundaria</span></div>
+      <div class="stat tilt" data-tilt="14"><b>3</b><span>lenguajes web</span></div>
+      <div class="stat tilt" data-tilt="14"><b>1</b><span>juego creado</span></div>
+      <div class="stat tilt" data-tilt="14"><b>100%</b><span>ganas de aprender</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- HABILIDADES -->
+<section class="section" id="habilidades">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow">02 · LO QUE SÉ HACER</p>
+      <h2>Mis <em>habilidades</em></h2>
+    </div>
+    <div class="ring-wrap reveal" id="ringWrap">
+      <div class="ring" id="ring">
+        <article class="rcard" style="--i:0">
+          <div class="r-ico">💻</div>
+          <h3>Informática</h3>
+          <p>Manejo básico de computadoras.</p>
+        </article>
+        <article class="rcard pink" style="--i:1">
+          <div class="r-ico">&lt;/&gt;</div>
+          <h3>Programación</h3>
+          <p>Conocimientos básicos de programación (HTML, CSS y JavaScript).</p>
+        </article>
+        <article class="rcard violet" style="--i:2">
+          <div class="r-ico">🤝</div>
+          <h3>Trabajo en equipo</h3>
+          <p>Colaboro con otros y aporto con responsabilidad.</p>
+        </article>
+        <article class="rcard" style="--i:3">
+          <div class="r-ico">🚀</div>
+          <h3>Aprendizaje</h3>
+          <p>Disposición para aprender y seguir instrucciones.</p>
+        </article>
+      </div>
+      <div class="ring-ctrl">
+        <button id="prev" aria-label="Anterior">◀</button>
+        <div class="dots" id="dots"><i class="on"></i><i></i><i></i><i></i></div>
+        <button id="next" aria-label="Siguiente">▶</button>
+      </div>
+      <p class="scene-hint">arrastra o usa las flechas</p>
+    </div>
+  </div>
+</section>
+
+<!-- FORMACIÓN Y EXPERIENCIA -->
+<section class="section" id="formacion">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow">03 · MI CAMINO</p>
+      <h2>Formación y <em>experiencia</em></h2>
+    </div>
+    <div class="timeline reveal">
+      <article class="tl-item card tilt" data-tilt="6">
+        <span class="tl-node"></span>
+        <span class="badge">EN CURSO</span>
+        <h3>Formación académica</h3>
+        <p class="tl-title">Educación secundaria</p>
+        <p>5to de secundaria (en curso)</p>
+      </article>
+      <article class="tl-item card tilt pink" data-tilt="6">
+        <span class="tl-node"></span>
+        <span class="badge alt">PRIMERA OPORTUNIDAD</span>
+        <h3>Experiencia laboral</h3>
+        <p class="tl-title">Sin experiencia laboral formal</p>
+        <p>Interés en adquirir experiencia y aprender nuevas tareas en un entorno de trabajo.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- CREACIONES -->
+<section class="section" id="creaciones">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow">04 · PROYECTOS</p>
+      <h2>Mis <em>creaciones</em></h2>
+    </div>
+
+    <div class="game-grid reveal">
+      <div class="game-info">
+        <span class="badge">JUEGO · HTML + CSS + JS</span>
+        <h3>NEON <b>RUSH</b></h3>
+        <p>Un juego de plataformas de habilidad y reflejos hecho por mí desde cero. Salta, vuela y cambia de dirección: cada nivel exige más precisión.</p>
+        <ul class="facts">
+          <li><b>3</b> niveles</li>
+          <li><b>3</b> modos: cubo, nave y onda</li>
+          <li><b>Canvas</b> 2D + partículas</li>
+        </ul>
+        <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        <p class="how"><b>PC:</b> ESPACIO / ↑ / W &nbsp;·&nbsp; <b>Móvil:</b> toca la pantalla &nbsp;·&nbsp; <b>Pausa:</b> ESC</p>
+        <div class="hero-btns">
+          <button class="btn btn-primary" id="playBtn2">▶ Jugar en ventana nueva</button>
+        </div>
+      </div>
+
+      <div class="arcade tilt" id="arcade" data-tilt="5">
+        <div class="arcade-top">
+          <i></i><i></i><i></i><span>neon_rush.exe</span>
+        </div>
+        <div class="arcade-screen" id="arcadeScreen">
+          <div class="poster">
+            <div class="poster-sky"></div>
+            <div class="poster-scene" aria-hidden="true">
+              <div class="p-cube"></div>
+              <div class="p-spikes"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              <div class="p-floor"></div>
+            </div>
+            <div class="poster-text">
+              <p class="eyebrow">3 NIVELES · 3 MODOS</p>
+              <h3>NEON <b>RUSH</b></h3>
+              <button class="btn btn-primary big" id="playBtn">▶ JUGAR AHORA</button>
+              <p class="eyebrow">SE ABRE EN UNA VENTANA NUEVA</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="soon-grid reveal">
+      <article class="soon card tilt" data-tilt="10">
+        <div class="soon-ico">+</div>
+        <h4>Próxima creación</h4>
+        <p>Aquí irán mis nuevos proyectos mientras sigo aprendiendo.</p>
+      </article>
+      <article class="soon card tilt pink" data-tilt="10">
+        <div class="soon-ico">+</div>
+        <h4>En construcción</h4>
+        <p>Cada proyecto nuevo es una oportunidad para mejorar.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section class="section" id="contacto">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow">05 · HABLEMOS</p>
+      <h2>Contacto</h2>
+      <p class="lead center">¿Tienes una primera oportunidad para mí? Escríbeme o llámame, con gusto responderé.</p>
+    </div>
+    <div class="contact-grid reveal">
+      <a class="contact card tilt" data-tilt="12" href="mailto:richardcoas13692963@gmail.com">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3z"/><path d="m3 7 9 6 9-6"/></svg>
+        <small>CORREO</small>
+        <b>richardcoas13692963@gmail.com</b>
+      </a>
+      <a class="contact card tilt pink" data-tilt="12" href="https://wa.me/59162392970" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+        <small>CELULAR · WHATSAPP</small>
+        <b>62392970</b>
+      </a>
+      <div class="contact card tilt violet" data-tilt="12">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 0 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+        <small>UBICACIÓN</small>
+        <b>El Alto, Bolivia</b>
+      </div>
+    </div>
+    <div class="center reveal">
+      <a class="btn btn-primary" href="assets/Curriculum_Richard_Condori.pdf" download>⬇ Descargar mi currículum (PDF)</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <p>RICHARD CONDORI <span>·</span> Hecho con HTML, CSS y JavaScript <span>·</span> <span id="year"></span></p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Neon Rush — Juego de plataformas</title>
+<link rel="stylesheet" href="style.css">
+<script>if(/[?&]embed=1/.test(location.search))document.documentElement.classList.add('embed');</script>
+</head>
+<body>
+<div class="app">
+  <header class="top">
+    <div class="logo">NEON<span>RUSH</span></div>
+    <div class="top-note">UN JUEGO DE HABILIDAD Y REFLEJOS</div>
+  </header>
+
+  <main>
+    <section id="menu" class="panel">
+      <p class="eyebrow">3 NIVELES · 3 MODOS DE JUEGO</p>
+      <h1>NEON RUSH</h1>
+      <p class="lead">Salta, vuela y cambia de dirección. Cada nivel exige más precisión.</p>
+      <div class="level-list">
+        <button class="level-card" data-level="0">
+          <span class="level-num">01</span><span class="level-info"><b>Primer impulso</b><small>Fácil · Velocidad normal</small></span><span class="level-arrow">▶</span>
+        </button>
+        <button class="level-card" data-level="1">
+          <span class="level-num">02</span><span class="level-info"><b>Zona de peligro</b><small>Medio · Más obstáculos</small></span><span class="level-arrow">▶</span>
+        </button>
+        <button class="level-card" data-level="2">
+          <span class="level-num">03</span><span class="level-info"><b>Último límite</b><small>Difícil · Más velocidad</small></span><span class="level-arrow">▶</span>
+        </button>
+      </div>
+      <p class="controls-hint">PC: ESPACIO / ↑ para jugar · Móvil: toca la pantalla</p>
+    </section>
+
+    <section id="game" class="game-wrap hidden">
+      <div class="hud">
+        <button id="backBtn" class="small-btn">← NIVELES</button>
+        <div class="hud-level"><b id="levelName">Primer impulso</b><span id="modeName">CUBO</span></div>
+        <button id="pauseBtn" class="small-btn">Ⅱ</button>
+      </div>
+      <div class="progress"><div id="progressFill"></div></div>
+      <canvas id="gameCanvas" width="960" height="540" aria-label="Área del juego"></canvas>
+      <div class="touch-hint" id="touchHint">TOCA PARA SALTAR · MANTÉN PARA VOLAR</div>
+      <div id="overlay" class="overlay hidden">
+        <div class="overlay-box">
+          <p class="eyebrow" id="resultEyebrow">INTÉNTALO OTRA VEZ</p>
+          <h2 id="resultTitle">¡Ups!</h2>
+          <p id="resultText">Puedes volver a intentarlo.</p>
+          <button id="retryBtn" class="main-btn">REINTENTAR</button>
+          <button id="nextBtn" class="main-btn secondary-btn hidden">SIGUIENTE NIVEL</button>
+          <button id="menuBtn" class="text-btn">Volver a niveles</button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>NEON RUSH <span>·</span> Hecho con HTML, CSS y JavaScript</footer>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
